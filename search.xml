@@ -31,13 +31,13 @@
       </categories>
   </entry>
   <entry>
-    <title>Brane_Tiling笔记</title>
-    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
+    <title>A short note on String-net condensation</title>
+    <url>/2026/12/10/A%20short%20note%20on%20String-net%20condensation/</url>
+    <content><![CDATA[<p>耗时两周甚至一周阅读完了0404617，非常美好的一个模型</p>
+<p><a href="/files/A short note on String-net condensation/Short note on String-net condensation.md" download>点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>拓扑弦理论</category>
       </categories>
   </entry>
   <entry>
@@ -51,19 +51,9 @@
       </categories>
   </entry>
   <entry>
-    <title>A short note on String-net condensation</title>
-    <url>/2026/12/10/A%20short%20note%20on%20String-net%20condensation/</url>
-    <content><![CDATA[<p>耗时两周甚至一周阅读完了0404617，非常美好的一个模型</p>
-<p><a href="/files/A short note on String-net condensation/Short note on String-net condensation.md" download>点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Note on Geometric Engineering and Topological Strings</title>
-    <url>/2026/04/13/Note-on-Geometric-Engineering-and-Topological-Strings/</url>
-    <content><![CDATA[<p>2026年春季在东南大学镜像对称性讨论班的ppt<br><a href="/files/Note-on-Geometric-Engineering-and-Topological-Strings/GETS.pdf">点此下载这个文件捏</a></p>
+    <title>Note on Holomorphic Anomaly Equation</title>
+    <url>/2025/11/28/HAE/</url>
+    <content><![CDATA[<p>一个关于Holomorphic Anomaly Equation的介绍<br><a href="/files/HAE/Note on Holomorphic Anomaly Equation.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
@@ -71,9 +61,9 @@
       </categories>
   </entry>
   <entry>
-    <title>Note on Holomorphic Anomaly Equation</title>
-    <url>/2025/11/28/HAE/</url>
-    <content><![CDATA[<p>一个关于Holomorphic Anomaly Equation的介绍<br><a href="/files/HAE/Note on Holomorphic Anomaly Equation.pdf">点此下载这个文件捏</a></p>
+    <title>Note on Geometric Engineering and Topological Strings</title>
+    <url>/2026/04/13/Note-on-Geometric-Engineering-and-Topological-Strings/</url>
+    <content><![CDATA[<p>2026年春季在东南大学镜像对称性讨论班的ppt<br><a href="/files/Note-on-Geometric-Engineering-and-Topological-Strings/GETS.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
@@ -112,13 +102,13 @@
       </categories>
   </entry>
   <entry>
-    <title>A short note on Class S theory</title>
-    <url>/2026/05/20/class-S-theory/</url>
-    <content><![CDATA[<p>2026年春季在东南大学讨论班的note，抄了2006.14025这篇review<br><a href="/files/class-S-theory/Note on Class S theory.pdf">点此下载这个文件捏</a></p>
+    <title>Brane_Tiling笔记</title>
+    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>超对称理论</category>
+        <category>拓扑弦理论</category>
       </categories>
   </entry>
   <entry>
@@ -134,16 +124,13 @@
       </categories>
   </entry>
   <entry>
-    <title>一个AI对《Fanged Noumena》导读的尝试</title>
-    <url>/2026/12/21/%E4%B8%80%E4%B8%AAAI%E5%AF%B9%E3%80%8AFanged%20Noumena%E3%80%8B%E5%AF%BC%E8%AF%BB%E7%9A%84%E5%B0%9D%E8%AF%95/</url>
-    <content><![CDATA[<p>让Deepseek做了一下Nick Land前中期文集《Fanged Noumena》的逐篇导读，修改了若干次提示词，可读性似乎还是略有欠缺但可以勉强读下去。</p>
-<p>AI翻译一个敏感点是喜欢乱翻专有名词，我让他按照“已经有了通用翻译的词为了可读性不必保留原文，需要特别注意的概念、翻译容易误读的概念、Land引入的概念、学界没有通用翻译的新概念、Land用到的特殊的意象和专有名词和隐喻才需要保留原文”的标准让他保留原文的词汇。</p>
-<p>不像Mark Fisher，国内似乎没有出版社严肃做过Land的书的翻译。只能出此下策。</p>
-<p><a href="/files/一个AI对《Fanged Noumena》导读的尝试/Fanged_Noumena_逐篇导读.pdf">点此下载这个文件捏</a></p>
+    <title>A short note on Class S theory</title>
+    <url>/2026/05/20/class-S-theory/</url>
+    <content><![CDATA[<p>2026年春季在东南大学讨论班的note，抄了2006.14025这篇review<br><a href="/files/class-S-theory/Note on Class S theory.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
-        <category>其他</category>
-        <category>控制论社会学</category>
+        <category>学术</category>
+        <category>超对称理论</category>
       </categories>
   </entry>
   <entry>
@@ -157,13 +144,26 @@
       </categories>
   </entry>
   <entry>
-    <title>一个关于镜像对称性的简介PPT</title>
-    <url>/2025/10/30/%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%9A%84%E7%AE%80%E4%BB%8BPPT/</url>
-    <content><![CDATA[<p>毕业论文的开题答辩PPT，主题是镜像对称性的理论和应用，由于答辩时间很短所以PPT内容也不多。<br><a href="/files/一个关于镜像对称性的简介PPT/陈嘉莘开题答辩ppt1031.pdf">点此下载这个文件捏</a></p>
+    <title>A short note on the Rotor model</title>
+    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
+    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
+<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>镜像对称性</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>AI写作对《Fanged Noumena》导读的尝试</title>
+    <url>/2026/12/21/%E4%B8%80%E4%B8%AAAI%E5%AF%B9%E3%80%8AFanged%20Noumena%E3%80%8B%E5%AF%BC%E8%AF%BB%E7%9A%84%E5%B0%9D%E8%AF%95/</url>
+    <content><![CDATA[<p>让Deepseek做了一下Nick Land前中期文集《Fanged Noumena》的逐篇导读，修改了若干次提示词，可读性似乎还是略有欠缺但可以勉强读下去。</p>
+<p>AI翻译一个敏感点是喜欢乱翻专有名词，我让他按照“已经有了通用翻译的词为了可读性不必保留原文，需要特别注意的概念、翻译容易误读的概念、Land引入的概念、学界没有通用翻译的新概念、Land用到的特殊的意象和专有名词和隐喻才需要保留原文”的标准让他保留原文的词汇。</p>
+<p>不像Mark Fisher，国内似乎没有出版社严肃做过Land的书的翻译。只能出此下策。</p>
+<p><a href="/files/一个AI对《Fanged Noumena》导读的尝试/Fanged_Noumena_逐篇导读.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>其他</category>
+        <category>控制论社会学</category>
       </categories>
   </entry>
   <entry>
@@ -178,33 +178,13 @@
       </categories>
   </entry>
   <entry>
-    <title>A short note on the Rotor model</title>
-    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
-    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
-<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
+    <title>一个关于镜像对称性的简介PPT</title>
+    <url>/2025/10/30/%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%9A%84%E7%AE%80%E4%BB%8BPPT/</url>
+    <content><![CDATA[<p>毕业论文的开题答辩PPT，主题是镜像对称性的理论和应用，由于答辩时间很短所以PPT内容也不多。<br><a href="/files/一个关于镜像对称性的简介PPT/陈嘉莘开题答辩ppt1031.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>两篇Fortuitous Lifting有关文章的阅读笔记</title>
-    <url>/2026/11/17/%E4%B8%A4%E7%AF%87Fortuitous%20Lifting%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>均研究了N&#x3D;4 SYM里面Fortuitous算符在考虑1-loop之后是否会被lift这个问题。<br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2606.27955.md" download>2606.27955</a><br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2511.09519.md" download>2511.09519</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>量子引力</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>两篇Fortuity有关文章的阅读笔记</title>
-    <url>/2026/10/25/%E4%B8%A4%E7%AF%87%E4%B8%8EFortuity%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>最近有点摆烂和迷茫了，感觉这些文章很难对在进行的研究有什么启发，但还是看一下。<br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2412.08695.md" download>2412.08695.md</a><br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2610.07135.md" download>2610.07135.md</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>量子引力</category>
+        <category>镜像对称性</category>
       </categories>
   </entry>
   <entry>
@@ -219,15 +199,23 @@
       </categories>
   </entry>
   <entry>
-    <title>两篇文章的阅读笔记</title>
-    <url>/2026/10/31/%E4%B8%A4%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>今天在ricepud.com上发内容一周年了，好耶。一开始发的主要是之前写的一些note，后来陆陆续续的发过毕业论文和一些讨论班note，直到这学期才开始做日常有计划的更新。我还是希望我能在AI时代保留一些看文章和学新东西的兴趣，当然为了之后升学我也得找时间做题目说是。</p>
-<p>这两篇第一篇是ABJM Bootstraping的，疑似内容很繁杂，我和AI齐心协力才勉强读完。第二篇是BMN quantum mechanics的index计算的，挺有意思。但疑似这个模型还是无法定义Fortuity。</p>
-<p><a href="/files/两篇文章的阅读笔记/2602.10196.md" download>2602.10196.md</a><br><a href="/files/两篇文章的阅读笔记/2605.25560.md" download>2605.25560.md</a></p>
+    <title>两篇Fortuity有关文章的阅读笔记</title>
+    <url>/2026/10/25/%E4%B8%A4%E7%AF%87%E4%B8%8EFortuity%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>最近有点摆烂和迷茫了，感觉这些文章很难对在进行的研究有什么启发，但还是看一下。<br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2412.08695.md" download>2412.08695.md</a><br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2610.07135.md" download>2610.07135.md</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>超对称理论</category>
+        <category>量子引力</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>两篇Fortuitous Lifting有关文章的阅读笔记</title>
+    <url>/2026/11/17/%E4%B8%A4%E7%AF%87Fortuitous%20Lifting%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>均研究了N&#x3D;4 SYM里面Fortuitous算符在考虑1-loop之后是否会被lift这个问题。<br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2606.27955.md" download>2606.27955</a><br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2511.09519.md" download>2511.09519</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>量子引力</category>
       </categories>
   </entry>
   <entry>
@@ -245,13 +233,15 @@
       </categories>
   </entry>
   <entry>
-    <title>毕业论文稿</title>
-    <url>/2026/04/16/%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0-%E6%AF%95%E4%B8%9A%E8%AE%BA%E6%96%87%E7%A8%BF/</url>
-    <content><![CDATA[<p>毕业论文稿，有关镜像对称性的一些笔记，错误可能较多。<br><a href="/files/持续更新-毕业论文稿/main.pdf">点此下载这个文件捏</a></p>
+    <title>两篇文章的阅读笔记</title>
+    <url>/2026/10/31/%E4%B8%A4%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>今天在ricepud.com上发内容一周年了，好耶。一开始发的主要是之前写的一些note，后来陆陆续续的发过毕业论文和一些讨论班note，直到这学期才开始做日常有计划的更新。我还是希望我能在AI时代保留一些看文章和学新东西的兴趣，当然为了之后升学我也得找时间做题目说是。</p>
+<p>这两篇第一篇是ABJM Bootstraping的，疑似内容很繁杂，我和AI齐心协力才勉强读完。第二篇是BMN quantum mechanics的index计算的，挺有意思。但疑似这个模型还是无法定义Fortuity。</p>
+<p><a href="/files/两篇文章的阅读笔记/2602.10196.md" download>2602.10196.md</a><br><a href="/files/两篇文章的阅读笔记/2605.25560.md" download>2605.25560.md</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>镜像对称性</category>
+        <category>超对称理论</category>
       </categories>
   </entry>
   <entry>
@@ -261,6 +251,16 @@
 ]]></content>
       <categories>
         <category>学术</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>毕业论文稿</title>
+    <url>/2026/04/16/%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0-%E6%AF%95%E4%B8%9A%E8%AE%BA%E6%96%87%E7%A8%BF/</url>
+    <content><![CDATA[<p>毕业论文稿，有关镜像对称性的一些笔记，错误可能较多。<br><a href="/files/持续更新-毕业论文稿/main.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>镜像对称性</category>
       </categories>
   </entry>
   <entry>
