@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>2d N=(2,2)超对称与镜像对称性</title>
+    <url>/2025/10/30/2dn22%E8%B6%85%E5%AF%B9%E7%A7%B0%E4%B8%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7/</url>
+    <content><![CDATA[<p>2025春超对称理论大作业，仓促写完，基本抄书。<br><a href="/files/2dn22超对称与镜像对称性/2dN=(2,2)超对称与镜像对称性 PB22000007陈嘉莘.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>超对称理论</category>
+      </categories>
+  </entry>
+  <entry>
     <title>3d N=2 理论的SymTFT</title>
     <url>/2026/09/11/3d%20N=2%20Holographic%20CFT%E7%9A%84SymTFT/</url>
     <content><![CDATA[<p>之前从未接触过SymTFT，这次阅读了2210.03703，简要学习了M theory出发的SymTFT的构造和differential cohomology相关内容。<br><a href="/files/3d N=2 Holographic CFT的SymTFT/2210.03703.md" download>2210.03703</a></p>
@@ -11,13 +21,23 @@
       </categories>
   </entry>
   <entry>
-    <title>2d N=(2,2)超对称与镜像对称性</title>
-    <url>/2025/10/30/2dn22%E8%B6%85%E5%AF%B9%E7%A7%B0%E4%B8%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7/</url>
-    <content><![CDATA[<p>2025春超对称理论大作业，仓促写完，基本抄书。<br><a href="/files/2dn22超对称与镜像对称性/2dN=(2,2)超对称与镜像对称性 PB22000007陈嘉莘.pdf">点此下载这个文件捏</a></p>
+    <title>Short Note on Fortuity</title>
+    <url>/2026/09/29/A%20Short%20Note%20in/</url>
+    <content><![CDATA[<p>组会pdf，概括了一下Fortuity的内容并总结了目前的研究现状，由于是手写的可能有错误<br><a href="/files/A Short Note in/Short Note on Fortuity.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>超对称理论</category>
+        <category>量子引力</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>Brane_Tiling笔记</title>
+    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>拓扑弦理论</category>
       </categories>
   </entry>
   <entry>
@@ -41,39 +61,19 @@
       </categories>
   </entry>
   <entry>
-    <title>Short Note on Fortuity</title>
-    <url>/2026/09/29/A%20Short%20Note%20in/</url>
-    <content><![CDATA[<p>组会pdf，概括了一下Fortuity的内容并总结了目前的研究现状，由于是手写的可能有错误<br><a href="/files/A Short Note in/Short Note on Fortuity.pdf">点此下载这个文件捏</a></p>
+    <title>Note on Geometric Engineering and Topological Strings</title>
+    <url>/2026/04/13/Note-on-Geometric-Engineering-and-Topological-Strings/</url>
+    <content><![CDATA[<p>2026年春季在东南大学镜像对称性讨论班的ppt<br><a href="/files/Note-on-Geometric-Engineering-and-Topological-Strings/GETS.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>量子引力</category>
+        <category>拓扑弦理论</category>
       </categories>
   </entry>
   <entry>
     <title>Note on Holomorphic Anomaly Equation</title>
     <url>/2025/11/28/HAE/</url>
     <content><![CDATA[<p>一个关于Holomorphic Anomaly Equation的介绍<br><a href="/files/HAE/Note on Holomorphic Anomaly Equation.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>拓扑弦理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Brane_Tiling笔记</title>
-    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>拓扑弦理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Note on Geometric Engineering and Topological Strings</title>
-    <url>/2026/04/13/Note-on-Geometric-Engineering-and-Topological-Strings/</url>
-    <content><![CDATA[<p>2026年春季在东南大学镜像对称性讨论班的ppt<br><a href="/files/Note-on-Geometric-Engineering-and-Topological-Strings/GETS.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
@@ -88,16 +88,6 @@
       <categories>
         <category>学术</category>
         <category>拓扑弦理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>A short note on the Rotor model</title>
-    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
-    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
-<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
       </categories>
   </entry>
   <entry>
@@ -144,6 +134,19 @@
       </categories>
   </entry>
   <entry>
+    <title>一个AI对《Fanged Noumena》导读的尝试</title>
+    <url>/2026/12/21/%E4%B8%80%E4%B8%AAAI%E5%AF%B9%E3%80%8AFanged%20Noumena%E3%80%8B%E5%AF%BC%E8%AF%BB%E7%9A%84%E5%B0%9D%E8%AF%95/</url>
+    <content><![CDATA[<p>让Deepseek做了一下Nick Land前中期文集《Fanged Noumena》的逐篇导读，修改了若干次提示词，可读性似乎还是略有欠缺但可以勉强读下去。</p>
+<p>AI翻译一个敏感点是喜欢乱翻专有名词，我让他按照“已经有了通用翻译的词为了可读性不必保留原文，需要特别注意的概念、翻译容易误读的概念、Land引入的概念、学界没有通用翻译的新概念、Land用到的特殊的意象和专有名词和隐喻才需要保留原文”的标准让他保留原文的词汇。</p>
+<p>不像Mark Fisher，国内似乎没有出版社严肃做过Land的书的翻译。只能出此下策。</p>
+<p><a href="/files/一个AI对《Fanged Noumena》导读的尝试/Fanged_Noumena_逐篇导读.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>其他</category>
+        <category>控制论社会学</category>
+      </categories>
+  </entry>
+  <entry>
     <title>A brief note on QFT compactification</title>
     <url>/2025/10/30/compactification-note/</url>
     <content><![CDATA[<p>2025春量子场论的大作业，写的也十分简陋。由于一直对紧致化比较希望学习因此写这个主题，但似乎写完也还是没有什么了解。之后还是得看一下相关的书系统学一下。<br><a href="/files/compactification-note/Classical and Quantum aspects of Field theory compactification.pdf">点此下载这个文件捏</a></p>
@@ -175,14 +178,13 @@
       </categories>
   </entry>
   <entry>
-    <title>两篇ABJM有关文章的阅读笔记</title>
-    <url>/2026/09/17/%E4%B8%A4%E7%AF%87%E4%B8%8EABJM%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>2512是去年有关Fortuity计算的一篇，1003是早期推导了3d N&#x3D;4的相关duality，特别是ABJM和ADHM quiver理论的IR duality的文章。</p>
-<p><a href="/files/两篇与ABJM有关文章的阅读笔记/2512.23603.md" download>2512.23603</a><br><a href="/files/两篇与ABJM有关文章的阅读笔记/1003.5694.md" download>1003.5694</a></p>
+    <title>A short note on the Rotor model</title>
+    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
+    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
+<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>超对称理论</category>
       </categories>
   </entry>
   <entry>
@@ -203,6 +205,17 @@
       <categories>
         <category>学术</category>
         <category>量子引力</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>两篇ABJM有关文章的阅读笔记</title>
+    <url>/2026/09/17/%E4%B8%A4%E7%AF%87%E4%B8%8EABJM%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>2512是去年有关Fortuity计算的一篇，1003是早期推导了3d N&#x3D;4的相关duality，特别是ABJM和ADHM quiver理论的IR duality的文章。</p>
+<p><a href="/files/两篇与ABJM有关文章的阅读笔记/2512.23603.md" download>2512.23603</a><br><a href="/files/两篇与ABJM有关文章的阅读笔记/1003.5694.md" download>1003.5694</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>超对称理论</category>
       </categories>
   </entry>
   <entry>
@@ -232,15 +245,6 @@
       </categories>
   </entry>
   <entry>
-    <title>之后尝试更新日常笔记</title>
-    <url>/2026/09/01/%E5%B0%9D%E8%AF%95%E6%9B%B4%E6%96%B0%E6%97%A5%E5%B8%B8%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>之后尝试发一点日常看文章或者上课记的笔记，可能会凑两三个发一次，每个都是非常短的。一方面是存个档，一方面是监督自己经常记点笔记。<br><a href="/files/尝试更新日常笔记/2608.04107.md" download>2608.04107.md</a><br><a href="/files/尝试更新日常笔记/0905.3415.md" download>0905.3415.md</a><br>这两篇一个是Aganagic之前有关M2膜的Chern-Simon matter从D2膜来的推导，一篇是Hosseini新的一篇有关twsited superpotential的精确表达式的文章，都读了一下并且记了大概内容。</p>
-]]></content>
-      <categories>
-        <category>学术</category>
-      </categories>
-  </entry>
-  <entry>
     <title>毕业论文稿</title>
     <url>/2026/04/16/%E6%8C%81%E7%BB%AD%E6%9B%B4%E6%96%B0-%E6%AF%95%E4%B8%9A%E8%AE%BA%E6%96%87%E7%A8%BF/</url>
     <content><![CDATA[<p>毕业论文稿，有关镜像对称性的一些笔记，错误可能较多。<br><a href="/files/持续更新-毕业论文稿/main.pdf">点此下载这个文件捏</a></p>
@@ -248,6 +252,15 @@
       <categories>
         <category>学术</category>
         <category>镜像对称性</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>之后尝试更新日常笔记</title>
+    <url>/2026/09/01/%E5%B0%9D%E8%AF%95%E6%9B%B4%E6%96%B0%E6%97%A5%E5%B8%B8%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>之后尝试发一点日常看文章或者上课记的笔记，可能会凑两三个发一次，每个都是非常短的。一方面是存个档，一方面是监督自己经常记点笔记。<br><a href="/files/尝试更新日常笔记/2608.04107.md" download>2608.04107.md</a><br><a href="/files/尝试更新日常笔记/0905.3415.md" download>0905.3415.md</a><br>这两篇一个是Aganagic之前有关M2膜的Chern-Simon matter从D2膜来的推导，一篇是Hosseini新的一篇有关twsited superpotential的精确表达式的文章，都读了一下并且记了大概内容。</p>
+]]></content>
+      <categories>
+        <category>学术</category>
       </categories>
   </entry>
   <entry>
