@@ -1301,9 +1301,26 @@ article .content .caption {
   vertical-align: middle;
   line-height: 20px;
 }
+#footer .footer-counter {
+  flex: 1 0 100%;
+  margin-top: 2px;
+  font-size: 13px;
+  line-height: 18px;
+}
+#footer .footer-counter-sep {
+  margin: 0 4px;
+}
 #footer .footer-right nav {
   font-size: 1.125rem;
   font-weight: 700;
+}
+body.has-busuanzi .content {
+  padding-bottom: 6rem;
+}
+@media (max-width: 39rem) {
+  body.has-busuanzi .content {
+    padding-bottom: 6.5rem;
+  }
 }
 @media (min-width: 39rem) {
   #footer {
