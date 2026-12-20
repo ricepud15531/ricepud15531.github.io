@@ -21,16 +21,6 @@
       </categories>
   </entry>
   <entry>
-    <title>Short Note on Fortuity</title>
-    <url>/2026/09/29/A%20Short%20Note%20in/</url>
-    <content><![CDATA[<p>组会pdf，概括了一下Fortuity的内容并总结了目前的研究现状，由于是手写的可能有错误<br><a href="/files/A Short Note in/Short Note on Fortuity.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>量子引力</category>
-      </categories>
-  </entry>
-  <entry>
     <title>A short note on String-net condensation</title>
     <url>/2026/12/10/A%20short%20note%20on%20String-net%20condensation/</url>
     <content><![CDATA[<p>耗时两周甚至一周阅读完了0404617，非常美好的一个模型</p>
@@ -51,9 +41,29 @@
       </categories>
   </entry>
   <entry>
+    <title>Short Note on Fortuity</title>
+    <url>/2026/09/29/A%20Short%20Note%20in/</url>
+    <content><![CDATA[<p>组会pdf，概括了一下Fortuity的内容并总结了目前的研究现状，由于是手写的可能有错误<br><a href="/files/A Short Note in/Short Note on Fortuity.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>量子引力</category>
+      </categories>
+  </entry>
+  <entry>
     <title>Note on Holomorphic Anomaly Equation</title>
     <url>/2025/11/28/HAE/</url>
     <content><![CDATA[<p>一个关于Holomorphic Anomaly Equation的介绍<br><a href="/files/HAE/Note on Holomorphic Anomaly Equation.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>拓扑弦理论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>Brane_Tiling笔记</title>
+    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
@@ -91,6 +101,16 @@
       </categories>
   </entry>
   <entry>
+    <title>A short note on the Rotor model</title>
+    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
+    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
+<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+      </categories>
+  </entry>
+  <entry>
     <title>A tiny note on BFSS and D0 brane</title>
     <url>/2026/11/16/Tiny%20note%20on%20BFSS%20and%20D0%20brane/</url>
     <content><![CDATA[<p>上周连续看到好几个有关这个主题的arxiv，很可能是OpenAI在10月初的结果的后续，我感觉BFSS挺有意思，因此稍微了解了一下。</p>
@@ -99,16 +119,6 @@
       <categories>
         <category>学术</category>
         <category>量子引力</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Brane_Tiling笔记</title>
-    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>拓扑弦理论</category>
       </categories>
   </entry>
   <entry>
@@ -144,16 +154,6 @@
       </categories>
   </entry>
   <entry>
-    <title>A short note on the Rotor model</title>
-    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
-    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
-<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-      </categories>
-  </entry>
-  <entry>
     <title>AI写作对《Fanged Noumena》导读的尝试</title>
     <url>/2026/12/21/%E4%B8%80%E4%B8%AAAI%E5%AF%B9%E3%80%8AFanged%20Noumena%E3%80%8B%E5%AF%BC%E8%AF%BB%E7%9A%84%E5%B0%9D%E8%AF%95/</url>
     <content><![CDATA[<p>让Deepseek做了一下Nick Land前中期文集《Fanged Noumena》的逐篇导读，修改了若干次提示词，可读性似乎还是略有欠缺但可以勉强读下去。</p>
@@ -164,6 +164,16 @@
       <categories>
         <category>其他</category>
         <category>控制论社会学</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>一个关于镜像对称性的简介PPT</title>
+    <url>/2025/10/30/%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%9A%84%E7%AE%80%E4%BB%8BPPT/</url>
+    <content><![CDATA[<p>毕业论文的开题答辩PPT，主题是镜像对称性的理论和应用，由于答辩时间很短所以PPT内容也不多。<br><a href="/files/一个关于镜像对称性的简介PPT/陈嘉莘开题答辩ppt1031.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>镜像对称性</category>
       </categories>
   </entry>
   <entry>
@@ -178,13 +188,13 @@
       </categories>
   </entry>
   <entry>
-    <title>一个关于镜像对称性的简介PPT</title>
-    <url>/2025/10/30/%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%9A%84%E7%AE%80%E4%BB%8BPPT/</url>
-    <content><![CDATA[<p>毕业论文的开题答辩PPT，主题是镜像对称性的理论和应用，由于答辩时间很短所以PPT内容也不多。<br><a href="/files/一个关于镜像对称性的简介PPT/陈嘉莘开题答辩ppt1031.pdf">点此下载这个文件捏</a></p>
+    <title>两篇Fortuitous Lifting有关文章的阅读笔记</title>
+    <url>/2026/11/17/%E4%B8%A4%E7%AF%87Fortuitous%20Lifting%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>均研究了N&#x3D;4 SYM里面Fortuitous算符在考虑1-loop之后是否会被lift这个问题。<br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2606.27955.md" download>2606.27955</a><br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2511.09519.md" download>2511.09519</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>镜像对称性</category>
+        <category>量子引力</category>
       </categories>
   </entry>
   <entry>
@@ -209,30 +219,6 @@
       </categories>
   </entry>
   <entry>
-    <title>两篇Fortuitous Lifting有关文章的阅读笔记</title>
-    <url>/2026/11/17/%E4%B8%A4%E7%AF%87Fortuitous%20Lifting%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>均研究了N&#x3D;4 SYM里面Fortuitous算符在考虑1-loop之后是否会被lift这个问题。<br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2606.27955.md" download>2606.27955</a><br><a href="/files/两篇Fortuitous Lifting有关文章的阅读笔记/2511.09519.md" download>2511.09519</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>量子引力</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>为什么不应该做Vibe Research？</title>
-    <url>/2026/08/26/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E5%BA%94%E8%AF%A5%E5%81%9AVibe%20Research%EF%BC%9F/</url>
-    <content><![CDATA[<p>3月23号，随着Schwartz的vibe physics放上anthropic的网站，agent工具第一次征服了学术流程。四到六月的Opus，GPT5，Fable，DSv4多个模型的发表又极大拓展了agent的能力。我几乎整个暑假都在尝试Vibe Research，结果是暑假没有任何成果不说，最终还愈发焦虑非常难受，感到无比虚无和对自己人生的质疑。直到今天我才意识到Vibe Research的危害，以及为什么我们不应该做Vibe Research。下面我会先说目前Vibe Research的缺陷和短板，再给出我们不该做Vibe Research的理由。</p>
-<p>Vibe Research顾名思义是仿照Vibe Coding来造的词，即某种许愿式、鼓励式依赖AI来完成工作的方法。但是，从源头上Coding和Research就有本质不同，软件开发是系统工程，一个工程师难以精通所有部分的技术；Coding几乎所有的价值都集中在成品软件或代码上，而实现手段只是必经的痛苦之路，因此用一个知识无比全面的工程师来黑盒完成所需的软件或代码是极其自然的想法，这就使得Vibe Coding是我们这个时代最有价值的事情之一。然而，同样的事情总会发生两次，第一次未必是悲剧，但第二次或许必然是闹剧。科研工作往往有一条连贯的主线，即便作者无法掌握所有细节，作者对主线也必须完全把握；科研的大量意义也存在于过程中，这些过程可能完全或大部分都不会在最终结论和论文里面体现，但这些过程依然作为难以被简单报告的成果而存在着。Vibe Research尝试在人类较少或几乎不干预的情况下让agent走出从出发到结果的主线，这就导致除了agent的上下文之外，世界上没有第二个知道全部细节和主线发展的研究者。考虑到上下文的快速衰减，导致即便到达了结果，整个研究流程也几乎难以完全回顾，这也是agent结果可读性较差的主要原因。</p>
-<p>Agent另一个特点是价值分析和成本收益分析能力很低，而且不像人类研究者可以在对一个项目较短时间的学习中获得这样的判断能力，这种低判断能力几乎贯穿agent工作的始终。导致agent经常进行大量对最终结果无实际推动的尝试，平白消耗本就不富余的上下文资源。这就导致所谓vibe research其实是agent这只无头苍蝇的几乎无计划的游走，尽管他确实可能可以取得一些结果，其中一部分甚至有相当的价值，但这样的结果无法被包括agent在内的任何人所真正理解，其研究过程也是几乎无参考性的。</p>
-<p>所以为什么我们不该做Vibe Research？我需要明确我所说的Vibe Research的概念，我特指的是只提供初始参考信息，并试图让agent在没有或较少人类指导的情况下到达希望的结论的这种行为。其实Schwartz最早所说的‘vibe research’并不满足这样的定义，他的研究是由人类进行高度参与的。但随后的一系列‘突破性’vibe成果让目前vibe research越来越接近上述许愿式定义，比如Jacobi猜想反例与S^6复结构例子，都是在几乎无人类干预的情况下得到的。</p>
-<p>Vibe Research最大的危害是难以让人真正了解过程中所需要的技术，这一方面导致形成不了在研究过程中判断方向的能力，一方面导致完全追求结果而失去了感受到科研乐趣的能力。前者导致的只是无法理解‘自己所做’的内容，做完一个项目或许知道了过程是怎么样的，但实际并没有提升自己操作这个过程的能力与重复类似过程的能力。后者完全摧毁了正常的学术兴趣观，因为进行研究的大量奖励本应集中在过程中的若干较小突破上，进行学习的大量奖励也在于逐步理解而非最终的学会。片面地追求结果直接导致逐渐失去感受整个过程的条件和能力，将研究和学习压缩到流程的终点，而终点和起点之外的东西完全被忽视了。失去了过程则直接失去了真正学术能产生兴趣的源头，使得所做的一切事情至少在‘乐趣’层面失去了意义，而这或许是大多数研究的动力来源，和人在学术系统中坚持下去的动力来源。</p>
-<p>我觉得学术研究大概和学习写一段文字是类似的。照抄一段别人的文字不会提高自己的文笔，而获得一段从黑盒中吐出的文字也是一样，无论文字本身有多少附加的社会效用和其他作用，因为这总归不是自己创造的文字。Vibe Research即便取得再多成果，真正的不受人类指导和参与的研究过程也无更多价值，因为事实本来就存在，科研的价值在于人类去发现事实而不是去再次证明事实存在。</p>
-]]></content>
-      <categories>
-        <category>其他</category>
-      </categories>
-  </entry>
-  <entry>
     <title>两篇文章的阅读笔记</title>
     <url>/2026/10/31/%E4%B8%A4%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
     <content><![CDATA[<p>今天在ricepud.com上发内容一周年了，好耶。一开始发的主要是之前写的一些note，后来陆陆续续的发过毕业论文和一些讨论班note，直到这学期才开始做日常有计划的更新。我还是希望我能在AI时代保留一些看文章和学新东西的兴趣，当然为了之后升学我也得找时间做题目说是。</p>
@@ -242,6 +228,42 @@
       <categories>
         <category>学术</category>
         <category>超对称理论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>为什么不应该做Vibe Research？</title>
+    <url>/2026/08/27/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E5%BA%94%E8%AF%A5%E5%81%9AVibe%20Research%EF%BC%9F/</url>
+    <content><![CDATA[<p>3月23号，随着Schwartz的vibe physics放上anthropic的网站，agent工具第一次征服了学术流程。四到六月的Opus，GPT5，Fable，DSv4多个模型的发表又极大拓展了agent的能力。我几乎整个暑假都在尝试Vibe Research，结果是暑假没有任何成果不说，最终还愈发焦虑非常难受，感到无比虚无和对自己人生的质疑。直到今天我才意识到Vibe Research的危害，以及为什么我们不应该做Vibe Research。下面我会先说目前Vibe Research的缺陷和短板，再给出我们不该做Vibe Research的理由。</p>
+<p>Vibe Research顾名思义是仿照Vibe Coding来造的词，即某种许愿式、鼓励式依赖AI来完成工作的方法。但是，从源头上Coding和Research就有本质不同，软件开发是系统工程，一个工程师难以精通所有部分的技术；Coding几乎所有的价值都集中在成品软件或代码上，而实现手段只是必经的痛苦之路，因此用一个知识无比全面的工程师来黑盒完成所需的软件或代码是极其自然的想法，这就使得Vibe Coding是我们这个时代最有价值的事情之一。然而，同样的事情总会发生两次，第一次未必是悲剧，但第二次或许必然是闹剧。科研工作往往有一条连贯的主线，即便作者无法掌握所有细节，作者对主线也必须完全把握；科研的大量意义也存在于过程中，这些过程可能完全或大部分都不会在最终结论和论文里面体现，但这些过程依然作为难以被简单报告的成果而存在着。Vibe Research尝试在人类较少或几乎不干预的情况下让agent走出从出发到结果的主线，这就导致除了agent的上下文之外，世界上没有第二个知道全部细节和主线发展的研究者。考虑到上下文的快速衰减，导致即便到达了结果，整个研究流程也几乎难以完全回顾，这也是agent结果可读性较差的主要原因。</p>
+<p>Agent另一个特点是价值分析和成本收益分析能力很低，而且不像人类研究者可以在对一个项目较短时间的学习中获得这样的判断能力，这种低判断能力几乎贯穿agent工作的始终。导致agent经常进行大量对最终结果无实际推动的尝试，平白消耗本就不富余的上下文资源。这就导致所谓vibe research其实是agent这只无头苍蝇的几乎无计划的游走，尽管他确实可能可以取得一些结果，其中一部分甚至有相当的价值，但这样的结果无法被包括agent在内的任何人所真正理解，其研究过程也是几乎无参考性的。</p>
+<p>所以为什么我们不该做Vibe Research？我需要明确我所说的Vibe Research的概念，我特指的是只提供初始参考信息，并试图让agent在没有或较少人类指导的情况下到达希望的结论的这种行为。其实Schwartz最早所说的‘vibe research’并不满足这样的定义，他的研究是由人类进行高度参与的。但随后的一系列‘突破性’vibe成果让目前vibe research越来越接近上述许愿式定义，比如Jacobi猜想反例与S^6复结构例子，都是在几乎无人类干预的情况下得到的。</p>
+<p>Vibe Research最大的危害是难以让人真正了解过程中所需要的技术，这一方面导致形成不了在研究过程中判断方向的能力，一方面导致完全追求结果而失去了感受到科研乐趣的能力。前者导致的只是无法理解‘自己所做’的内容，做完一个项目或许知道了过程是怎么样的，但实际并没有提升自己操作这个过程的能力与重复类似过程的能力。后者完全摧毁了正常的学术兴趣观，因为进行研究的大量奖励本应集中在过程中的若干较小突破上，进行学习的大量奖励也在于逐步理解而非最终的学会。片面地追求结果直接导致逐渐失去感受整个过程的条件和能力，将研究和学习压缩到流程的终点，而终点和起点之外的东西完全被忽视了。失去了过程则直接失去了真正学术能产生兴趣的源头，使得所做的一切事情至少在‘乐趣’层面失去了意义，而这或许是大多数研究的动力来源，和人在学术系统中坚持下去的动力来源。</p>
+<p>我觉得学术研究大概和学习写一段文字是类似的。照抄一段别人的文字不会提高自己的文笔，而获得一段从黑盒中吐出的文字也是一样，无论文字本身有多少附加的社会效用和其他作用，因为这总归不是自己创造的文字。Vibe Research即便取得再多成果，真正的不受人类指导和参与的研究过程也无更多价值，因为事实本来就存在，科研的价值在于人类去发现事实而不是去再次证明事实存在。</p>
+]]></content>
+      <categories>
+        <category>其他</category>
+        <category>社会讨论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>之前的文章：所谓“模型一代”</title>
+    <url>/2026/12/21/%E4%B9%8B%E5%89%8D%E7%9A%84%E6%96%87%E7%AB%A0%EF%BC%9A%E6%89%80%E8%B0%93%E2%80%9C%E6%A8%A1%E5%9E%8B%E4%B8%80%E4%BB%A3%E2%80%9D/</url>
+    <content><![CDATA[<p>这个是对当时微信群里和朋友圈里流传较广的一篇文章有感：<a href="https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw">https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw</a></p>
+<p>所谓“模型一代”</p>
+<p>2026.11.21</p>
+<p>前几天这篇文章获得了很多转发和关注，我觉得这篇文章所表达的心态是非常典型和代表性的，AI的冲击暴露出了现代社会与高等教育这座冰山隐藏于水面之下的部分，不同的价值观所引发的不同反应在这样的时代背景下被放大到值得我们思考的地步了。</p>
+<p>但在讨论这个之前，我们还是先讨论一下人是如何存在的，因为AI的冲击其实就是在拷问着不同价值观对于人们工作、发展和存在的意义的回答。</p>
+<p>两千年前孔子说“君子不器”，这是相当残酷的一句话，因为他其实直指了一个事实：真正自食其力的人难以避免在社会中被分工，成为“器”（或者好听一点，成为专才）。而那些处在更高地位的人需要成为通才和“不器”，一方面展示他们所拥有的超过普通人的时间和资源，一方面说明着这种“不器”的追求似乎是某种奢侈品，在两千年前那样的社会里，这是与普通人天然隔绝的。</p>
+<p>不过，现代性的发展将这种隔绝在抽象的层面上开放开来，它在形式层面确定了若干以突破枷锁为目的的普遍原则，但是分工与工具化只是以间接却更加普遍的方式出现。它从“器”变成了马克思的alienation和objectification，变成卢卡奇的reification，变成了霍克海默的instrumentalization。这些概念都刻画着绝大多数人已经成为也不得不成为某个领域的“器”的命运。而这种分工与“器”化在近现代最终明确地指向了商品化，人们的学习、发展、劳动成为了商品，人的存在也被压缩为一系列可供定价、比较和交易的属性，成为了若干商品的打包销售。我们能在这个视角下理解很多社会现象，人的使用价值显然不等于人的价值，而人的实用价值也与价格并无必然联系（人们经常把这些当做规律和经验，但这无法摆脱商品交换所根植的荒诞性，因此当这些经验被反例否定都尝试逃避）。无论如何，对于所有社会现象，我们以商品的视角考虑才能获得更全面的理解。</p>
+<p>高等教育也被纳入了这样的社会存在的一部分。高等教育本身是商品，但更重要的，它成为了对人这个现代社会最重要的商品的加工过程。对于一些人来说，高等教育充盈了人的价值与使用价值，但这种价值不一定反映在价格上，这就像若干基础或理论学科的学生所经常抱怨的他们在劳动力市场和工业界的遭遇一样。对于另一些人来说，高等教育只是商品的一次外观调整，它甚至并未触及价值层面，这就像市场上同样产地的货被贴上了不同厂家的牌，而名牌商品就能获得更广的销路和更高的价格。</p>
+<p>同样，另一个伴随着物化与商品化的就是等级制。这种等级制已经随着历史的发展（或黑格尔“自由意识的发展”）逐渐由直接变为间接，但其根本仍然不变地存在着，这种根本的存在来自商品和物品的自然分级。显然，人之间不应建立也难以定义一个能分级的偏序关系，但在商品之间分级是无比自然的，就像勃艮第以风土而分级的葡萄酒一样。商品的分级被投射到人们的分级以及难以剔除的隐性的等级观念。这样的等级观念是广泛的，有一些（如生产资料、财产）容易把握并且比较明显，而很多（如人本身的特质、人的学习和发展）虽然也从社会存在中产生，但把握他们却是很困难的。</p>
+<p>我们可以如此进入AI的问题了。现在出现了一把万能钥匙，一块点金石，一个几乎是我们已知的最全能的商品，这就是AI。但更有趣的是，这个商品并非物质市场层面的，反而它直接作用于以劳动力为商品的市场，文章中所有现象可以从此理解：有人痛恨着这样商品的出现会让自己所身处的等级位置不复存在，有人忧虑着自己作为商品的加工和贴牌过程变得没有意义，有人融入和把握着这样的新的商品过程来获得新的“成功”。事实上，那篇文章的氛围就带着一种被高等教育和高等学府所带来的傲慢和矫情：害怕自己的地位不复存在、泯然众人，因而焦虑甚至反感于AI的改变，却也害怕自己无法把握商品增值与发展的机会，因而积极追求着并嫉妒着那些在AI出现中成功的人。当然，这不是他们的错，甚至不是任何一个人的错，现代社会的商品化是大趋势，而商品化的过程被冲击、质疑甚至瓦解也是这样的大趋势。</p>
+<p>所以路在哪里呢？我们在一个难以不被“器”化和商品化的历史里怎么存在呢？我们当然可以一切照旧，像高等教育体制面对社会的无数改变所做的一样，只是在已经停下的火车里摇晃身体假装它仍在前进，只是运行着系统来试图论证系统该被运行。但我觉得被冲击的商品化和物化体系反而使那些具有超越性的事物更显光芒：若干商品世界的所谓规律的荒诞性被更直接地展示出来，展示着那些现有或者被许诺的世俗成功无非也是一起通向“尔曹身与名俱灭”，因而我们更该找到一些可以超越自然与社会给我们的形式的东西，更该勇敢和无畏的走向原来社会无处不在的对异化的默观，更该追求自己在可能超越社会所定义的价值里的实现。这样的具有超越性的东西可能是数学物理、可能是哲学历史或者其他学科和工作。不像其他那些即将作古的规律、事物或者一些等级一样，AI的出现只会让这些超越的研究被扬弃或者以另一种方式发展，但绝不会彻底否定它们。</p>
+<p>这样或许是比较主动的“模型一代”。</p>
+]]></content>
+      <categories>
+        <category>其他</category>
+        <category>社会讨论</category>
       </categories>
   </entry>
   <entry>
