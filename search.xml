@@ -11,73 +11,9 @@
       </categories>
   </entry>
   <entry>
-    <title>A short note on gauge theory and string-net condensation</title>
-    <url>/2026/12/26/A%20short%20note%20on%20gauge%20theory%20and%20String-net%20condensation/</url>
-    <content><![CDATA[<p>比较艰难地看完这篇，但感觉不如Rotor model<br><a href="/files/A short note on gauge theory and String-net condensation/Gauge theory from string-net condensation.md" download>点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>拓扑序</category>
-      </categories>
-  </entry>
-  <entry>
     <title>Short Note on Fortuity</title>
     <url>/2026/09/29/A%20Short%20Note%20in/</url>
     <content><![CDATA[<p>组会pdf，概括了一下Fortuity的内容并总结了目前的研究现状，由于是手写的可能有错误<br><a href="/files/A Short Note in/Short Note on Fortuity.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>量子引力</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>A short note on String-net condensation</title>
-    <url>/2026/12/10/A%20short%20note%20on%20String-net%20condensation/</url>
-    <content><![CDATA[<p>耗时两周甚至一周阅读完了0404617，非常美好的一个模型</p>
-<p><a href="/files/A short note on String-net condensation/Short note on String-net condensation.md" download>点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>3d N=2 理论的SymTFT</title>
-    <url>/2026/09/11/3d%20N=2%20Holographic%20CFT%E7%9A%84SymTFT/</url>
-    <content><![CDATA[<p>之前从未接触过SymTFT，这次阅读了2210.03703，简要学习了M theory出发的SymTFT的构造和differential cohomology相关内容。<br><a href="/files/3d N=2 Holographic CFT的SymTFT/2210.03703.md" download>2210.03703</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>超对称理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Brane_Tiling笔记</title>
-    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>拓扑弦理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Note on Holomorphic Anomaly Equation</title>
-    <url>/2025/11/28/HAE/</url>
-    <content><![CDATA[<p>一个关于Holomorphic Anomaly Equation的介绍<br><a href="/files/HAE/Note on Holomorphic Anomaly Equation.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>拓扑弦理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>Notes on &quot;Is time travel possible?&quot;</title>
-    <url>/2026/12/31/Notes%20on%20Is%20time%20travel%20possible/</url>
-    <content><![CDATA[<p>这是非常简短的一篇小短文，其实人们早在1940s就知道Godel geodesic有闭合类时曲线的性质了，这篇文章主要的argument就是纠正一个问题：旅行者回到过去，是否必然违反热力学第二定律，而答案是不必然。这就意味着至少理论上携带未来的记忆穿越到过去是不被热力学定律阻止的。</p>
-<p>但是这篇文章完全没有讨论全局因果性自洽问题，也没有讨论Hawking的时序保护猜想，不过至少在此我们可以说明局域热力学自洽性与全局因果自洽性是两个独立的问题，即使所有物理过程都满足局域熵增，旅行者仍然可能通过改变过去，破坏自己进行时间旅行的前提。</p>
-<p>希望之后有一天，可以看到第二个问题也被解决，直至看到时间旅行的存在。</p>
-<p>或许这样的文章正是时间旅行的hyperstition呢。</p>
-<p><a href="/files/Notes on Is time travel possible/Is time travel possible？.md" download>点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
@@ -95,9 +31,69 @@
       </categories>
   </entry>
   <entry>
+    <title>A short note on String-net condensation</title>
+    <url>/2026/12/10/A%20short%20note%20on%20String-net%20condensation/</url>
+    <content><![CDATA[<p>耗时两周甚至一周阅读完了0404617，非常美好的一个模型</p>
+<p><a href="/files/A short note on String-net condensation/Short note on String-net condensation.md" download>点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>A short note on gauge theory and string-net condensation</title>
+    <url>/2026/12/26/A%20short%20note%20on%20gauge%20theory%20and%20String-net%20condensation/</url>
+    <content><![CDATA[<p>比较艰难地看完这篇，但感觉不如Rotor model<br><a href="/files/A short note on gauge theory and String-net condensation/Gauge theory from string-net condensation.md" download>点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>拓扑序</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>Brane_Tiling笔记</title>
+    <url>/2026/02/12/Brane-Tiling%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>一个关于Brane Tiling的笔记，照抄Yamazaki<br><a href="/files/Brane-Tiling笔记/Brane Tiling1.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>拓扑弦理论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>3d N=2 理论的SymTFT</title>
+    <url>/2026/09/11/3d%20N=2%20Holographic%20CFT%E7%9A%84SymTFT/</url>
+    <content><![CDATA[<p>之前从未接触过SymTFT，这次阅读了2210.03703，简要学习了M theory出发的SymTFT的构造和differential cohomology相关内容。<br><a href="/files/3d N=2 Holographic CFT的SymTFT/2210.03703.md" download>2210.03703</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>超对称理论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>Note on Geometric Engineering and Topological Strings</title>
+    <url>/2026/04/13/Note-on-Geometric-Engineering-and-Topological-Strings/</url>
+    <content><![CDATA[<p>2026年春季在东南大学镜像对称性讨论班的ppt<br><a href="/files/Note-on-Geometric-Engineering-and-Topological-Strings/GETS.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>拓扑弦理论</category>
+      </categories>
+  </entry>
+  <entry>
     <title>A Note on Perturbative Topological String</title>
     <url>/2025/10/30/Note-on-Perturbative-Topological-String/</url>
     <content><![CDATA[<p>在学习Marino的Lecture时的Note，主要是微扰部分，没有非微扰部分。完成时间大概是2024年12月。<br><a href="/files/Note-on-Perturbative-Topological-String/perturbative topological string.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>拓扑弦理论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>Note on Holomorphic Anomaly Equation</title>
+    <url>/2025/11/28/HAE/</url>
+    <content><![CDATA[<p>一个关于Holomorphic Anomaly Equation的介绍<br><a href="/files/HAE/Note on Holomorphic Anomaly Equation.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
@@ -115,6 +111,16 @@
       </categories>
   </entry>
   <entry>
+    <title>A short note on the Rotor model</title>
+    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
+    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
+<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+      </categories>
+  </entry>
+  <entry>
     <title>A tiny note on BFSS and D0 brane</title>
     <url>/2026/11/16/Tiny%20note%20on%20BFSS%20and%20D0%20brane/</url>
     <content><![CDATA[<p>上周连续看到好几个有关这个主题的arxiv，很可能是OpenAI在10月初的结果的后续，我感觉BFSS挺有意思，因此稍微了解了一下。</p>
@@ -126,13 +132,17 @@
       </categories>
   </entry>
   <entry>
-    <title>Note on Geometric Engineering and Topological Strings</title>
-    <url>/2026/04/13/Note-on-Geometric-Engineering-and-Topological-Strings/</url>
-    <content><![CDATA[<p>2026年春季在东南大学镜像对称性讨论班的ppt<br><a href="/files/Note-on-Geometric-Engineering-and-Topological-Strings/GETS.pdf">点此下载这个文件捏</a></p>
+    <title>Notes on &quot;Is time travel possible?&quot;</title>
+    <url>/2026/12/31/Notes%20on%20Is%20time%20travel%20possible/</url>
+    <content><![CDATA[<p>这是非常简短的一篇小短文，其实人们早在1940s就知道Godel geodesic有闭合类时曲线的性质了，这篇文章主要的argument就是纠正一个问题：旅行者回到过去，是否必然违反热力学第二定律，而答案是不必然。这就意味着至少理论上携带未来的记忆穿越到过去是不被热力学定律阻止的。</p>
+<p>但是这篇文章完全没有讨论全局因果性自洽问题，也没有讨论Hawking的时序保护猜想，不过至少在此我们可以说明局域热力学自洽性与全局因果自洽性是两个独立的问题，即使所有物理过程都满足局域熵增，旅行者仍然可能通过改变过去，破坏自己进行时间旅行的前提。</p>
+<p>希望之后有一天，可以看到第二个问题也被解决，直至看到时间旅行的存在。</p>
+<p>或许这样的文章正是时间旅行的hyperstition呢。</p>
+<p><a href="/files/Notes on Is time travel possible/Is time travel possible？.md" download>点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>拓扑弦理论</category>
+        <category>量子引力</category>
       </categories>
   </entry>
   <entry>
@@ -145,6 +155,26 @@
       <categories>
         <category>学术</category>
         <category>量子引力</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>A short note on Class S theory</title>
+    <url>/2026/05/20/class-S-theory/</url>
+    <content><![CDATA[<p>2026年春季在东南大学讨论班的note，抄了2006.14025这篇review<br><a href="/files/class-S-theory/Note on Class S theory.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>超对称理论</category>
+      </categories>
+  </entry>
+  <entry>
+    <title>A brief note on QFT compactification</title>
+    <url>/2025/10/30/compactification-note/</url>
+    <content><![CDATA[<p>2025春量子场论的大作业，写的也十分简陋。由于一直对紧致化比较希望学习因此写这个主题，但似乎写完也还是没有什么了解。之后还是得看一下相关的书系统学一下。<br><a href="/files/compactification-note/Classical and Quantum aspects of Field theory compactification.pdf">点此下载这个文件捏</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>量子场论</category>
       </categories>
   </entry>
   <entry>
@@ -161,43 +191,14 @@
       </categories>
   </entry>
   <entry>
-    <title>A short note on Class S theory</title>
-    <url>/2026/05/20/class-S-theory/</url>
-    <content><![CDATA[<p>2026年春季在东南大学讨论班的note，抄了2006.14025这篇review<br><a href="/files/class-S-theory/Note on Class S theory.pdf">点此下载这个文件捏</a></p>
+    <title>三篇ABJM有关文章的阅读笔记</title>
+    <url>/2026/09/04/%E4%B8%89%E7%AF%87ABJM%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>读了三篇ABJM相关的文章。1511.04085这一篇计算的是large N twisted Index，并且成功匹配了一类系统的黑洞熵。2607.07255这一篇从M theory出发推导了ABJM grand potential中的cubic和linear term的起源。1211.1251这一篇是最早研究ABJM Instanton的文章，得到了有关WS和M2 Instanton的初步结论。</p>
+<p>我整体还是比较喜欢ABJM模型的，可以某种程度上让我们理解一点M理论（M2 brane），同时整体也没有复杂的计算。我觉得那些喜欢4d N&#x3D;4 SYM的人喜欢的原因也差不多吧（虽然我不太了解这个模型）。但是ABJM确实不是非常困难的模型，重要的工作已经全被做完了，之后还是得看一看其他的。<br><a href="/files/三篇ABJM有关文章的阅读笔记/2607.07255.md" download>2607.07255</a><br><a href="/files/三篇ABJM有关文章的阅读笔记/1511.04085.md" download>1511.04085</a><br><a href="/files/三篇ABJM有关文章的阅读笔记/1211.1251.md" download>1211.1251</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
         <category>超对称理论</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>A short note on the Rotor model</title>
-    <url>/2026/12/17/Short%20Note%20on%20the%20Rotor%20model/</url>
-    <content><![CDATA[<p>Notes when reading hep-th\0507118</p>
-<p><a href="/files/Short Note on the Rotor model/The rotor model.md" download>点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>一个关于镜像对称性的简介PPT</title>
-    <url>/2025/10/30/%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%9A%84%E7%AE%80%E4%BB%8BPPT/</url>
-    <content><![CDATA[<p>毕业论文的开题答辩PPT，主题是镜像对称性的理论和应用，由于答辩时间很短所以PPT内容也不多。<br><a href="/files/一个关于镜像对称性的简介PPT/陈嘉莘开题答辩ppt1031.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>镜像对称性</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>A brief note on QFT compactification</title>
-    <url>/2025/10/30/compactification-note/</url>
-    <content><![CDATA[<p>2025春量子场论的大作业，写的也十分简陋。由于一直对紧致化比较希望学习因此写这个主题，但似乎写完也还是没有什么了解。之后还是得看一下相关的书系统学一下。<br><a href="/files/compactification-note/Classical and Quantum aspects of Field theory compactification.pdf">点此下载这个文件捏</a></p>
-]]></content>
-      <categories>
-        <category>学术</category>
-        <category>量子场论</category>
       </categories>
   </entry>
   <entry>
@@ -211,14 +212,13 @@
       </categories>
   </entry>
   <entry>
-    <title>三篇ABJM有关文章的阅读笔记</title>
-    <url>/2026/09/04/%E4%B8%89%E7%AF%87ABJM%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>读了三篇ABJM相关的文章。1511.04085这一篇计算的是large N twisted Index，并且成功匹配了一类系统的黑洞熵。2607.07255这一篇从M theory出发推导了ABJM grand potential中的cubic和linear term的起源。1211.1251这一篇是最早研究ABJM Instanton的文章，得到了有关WS和M2 Instanton的初步结论。</p>
-<p>我整体还是比较喜欢ABJM模型的，可以某种程度上让我们理解一点M理论（M2 brane），同时整体也没有复杂的计算。我觉得那些喜欢4d N&#x3D;4 SYM的人喜欢的原因也差不多吧（虽然我不太了解这个模型）。但是ABJM确实不是非常困难的模型，重要的工作已经全被做完了，之后还是得看一看其他的。<br><a href="/files/三篇ABJM有关文章的阅读笔记/2607.07255.md" download>2607.07255</a><br><a href="/files/三篇ABJM有关文章的阅读笔记/1511.04085.md" download>1511.04085</a><br><a href="/files/三篇ABJM有关文章的阅读笔记/1211.1251.md" download>1211.1251</a></p>
+    <title>一个关于镜像对称性的简介PPT</title>
+    <url>/2025/10/30/%E4%B8%80%E4%B8%AA%E5%85%B3%E4%BA%8E%E9%95%9C%E5%83%8F%E5%AF%B9%E7%A7%B0%E6%80%A7%E7%9A%84%E7%AE%80%E4%BB%8BPPT/</url>
+    <content><![CDATA[<p>毕业论文的开题答辩PPT，主题是镜像对称性的理论和应用，由于答辩时间很短所以PPT内容也不多。<br><a href="/files/一个关于镜像对称性的简介PPT/陈嘉莘开题答辩ppt1031.pdf">点此下载这个文件捏</a></p>
 ]]></content>
       <categories>
         <category>学术</category>
-        <category>超对称理论</category>
+        <category>镜像对称性</category>
       </categories>
   </entry>
   <entry>
@@ -248,6 +248,16 @@
       </categories>
   </entry>
   <entry>
+    <title>两篇Fortuity有关文章的阅读笔记</title>
+    <url>/2026/10/25/%E4%B8%A4%E7%AF%87%E4%B8%8EFortuity%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>最近有点摆烂和迷茫了，感觉这些文章很难对在进行的研究有什么启发，但还是看一下。<br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2412.08695.md" download>2412.08695.md</a><br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2610.07135.md" download>2610.07135.md</a></p>
+]]></content>
+      <categories>
+        <category>学术</category>
+        <category>量子引力</category>
+      </categories>
+  </entry>
+  <entry>
     <title>两篇文章的阅读笔记</title>
     <url>/2026/10/31/%E4%B8%A4%E7%AF%87%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
     <content><![CDATA[<p>今天在ricepud.com上发内容一周年了，好耶。一开始发的主要是之前写的一些note，后来陆陆续续的发过毕业论文和一些讨论班note，直到这学期才开始做日常有计划的更新。我还是希望我能在AI时代保留一些看文章和学新东西的兴趣，当然为了之后升学我也得找时间做题目说是。</p>
@@ -260,13 +270,24 @@
       </categories>
   </entry>
   <entry>
-    <title>两篇Fortuity有关文章的阅读笔记</title>
-    <url>/2026/10/25/%E4%B8%A4%E7%AF%87%E4%B8%8EFortuity%E6%9C%89%E5%85%B3%E6%96%87%E7%AB%A0%E7%9A%84%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0/</url>
-    <content><![CDATA[<p>最近有点摆烂和迷茫了，感觉这些文章很难对在进行的研究有什么启发，但还是看一下。<br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2412.08695.md" download>2412.08695.md</a><br><a href="/files/两篇与Fortuity有关文章的阅读笔记/2610.07135.md" download>2610.07135.md</a></p>
+    <title>之前的文章：所谓“模型一代”</title>
+    <url>/2026/12/21/%E4%B9%8B%E5%89%8D%E7%9A%84%E6%96%87%E7%AB%A0%EF%BC%9A%E6%89%80%E8%B0%93%E2%80%9C%E6%A8%A1%E5%9E%8B%E4%B8%80%E4%BB%A3%E2%80%9D/</url>
+    <content><![CDATA[<p>这个是对当时微信群里和朋友圈里流传较广的一篇文章有感：<a href="https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw">https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw</a></p>
+<p>所谓“模型一代”</p>
+<p>2026.11.21</p>
+<p>前几天这篇文章获得了很多转发和关注，我觉得这篇文章所表达的心态是非常典型和代表性的，AI的冲击暴露出了现代社会与高等教育这座冰山隐藏于水面之下的部分，不同的价值观所引发的不同反应在这样的时代背景下被放大到值得我们思考的地步了。</p>
+<p>但在讨论这个之前，我们还是先讨论一下人是如何存在的，因为AI的冲击其实就是在拷问着不同价值观对于人们工作、发展和存在的意义的回答。</p>
+<p>两千年前孔子说“君子不器”，这是相当残酷的一句话，因为他其实直指了一个事实：真正自食其力的人难以避免在社会中被分工，成为“器”（或者好听一点，成为专才）。而那些处在更高地位的人需要成为通才和“不器”，一方面展示他们所拥有的超过普通人的时间和资源，一方面说明着这种“不器”的追求似乎是某种奢侈品，在两千年前那样的社会里，这是与普通人天然隔绝的。</p>
+<p>不过，现代性的发展将这种隔绝在抽象的层面上开放开来，它在形式层面确定了若干以突破枷锁为目的的普遍原则，但是分工与工具化只是以间接却更加普遍的方式出现。它从“器”变成了马克思的alienation和objectification，变成卢卡奇的reification，变成了霍克海默的instrumentalization。这些概念都刻画着绝大多数人已经成为也不得不成为某个领域的“器”的命运。而这种分工与“器”化在近现代最终明确地指向了商品化，人们的学习、发展、劳动成为了商品，人的存在也被压缩为一系列可供定价、比较和交易的属性，成为了若干商品的打包销售。我们能在这个视角下理解很多社会现象，人的使用价值显然不等于人的价值，而人的实用价值也与价格并无必然联系（人们经常把这些当做规律和经验，但这无法摆脱商品交换所根植的荒诞性，因此当这些经验被反例否定都尝试逃避）。无论如何，对于所有社会现象，我们以商品的视角考虑才能获得更全面的理解。</p>
+<p>高等教育也被纳入了这样的社会存在的一部分。高等教育本身是商品，但更重要的，它成为了对人这个现代社会最重要的商品的加工过程。对于一些人来说，高等教育充盈了人的价值与使用价值，但这种价值不一定反映在价格上，这就像若干基础或理论学科的学生所经常抱怨的他们在劳动力市场和工业界的遭遇一样。对于另一些人来说，高等教育只是商品的一次外观调整，它甚至并未触及价值层面，这就像市场上同样产地的货被贴上了不同厂家的牌，而名牌商品就能获得更广的销路和更高的价格。</p>
+<p>同样，另一个伴随着物化与商品化的就是等级制。这种等级制已经随着历史的发展（或黑格尔“自由意识的发展”）逐渐由直接变为间接，但其根本仍然不变地存在着，这种根本的存在来自商品和物品的自然分级。显然，人之间不应建立也难以定义一个能分级的偏序关系，但在商品之间分级是无比自然的，就像勃艮第以风土而分级的葡萄酒一样。商品的分级被投射到人们的分级以及难以剔除的隐性的等级观念。这样的等级观念是广泛的，有一些（如生产资料、财产）容易把握并且比较明显，而很多（如人本身的特质、人的学习和发展）虽然也从社会存在中产生，但把握他们却是很困难的。</p>
+<p>我们可以如此进入AI的问题了。现在出现了一把万能钥匙，一块点金石，一个几乎是我们已知的最全能的商品，这就是AI。但更有趣的是，这个商品并非物质市场层面的，反而它直接作用于以劳动力为商品的市场，文章中所有现象可以从此理解：有人痛恨着这样商品的出现会让自己所身处的等级位置不复存在，有人忧虑着自己作为商品的加工和贴牌过程变得没有意义，有人融入和把握着这样的新的商品过程来获得新的“成功”。事实上，那篇文章的氛围就带着一种被高等教育和高等学府所带来的傲慢和矫情：害怕自己的地位不复存在、泯然众人，因而焦虑甚至反感于AI的改变，却也害怕自己无法把握商品增值与发展的机会，因而积极追求着并嫉妒着那些在AI出现中成功的人。当然，这不是他们的错，甚至不是任何一个人的错，现代社会的商品化是大趋势，而商品化的过程被冲击、质疑甚至瓦解也是这样的大趋势。</p>
+<p>所以路在哪里呢？我们在一个难以不被“器”化和商品化的历史里怎么存在呢？我们当然可以一切照旧，像高等教育体制面对社会的无数改变所做的一样，只是在已经停下的火车里摇晃身体假装它仍在前进，只是运行着系统来试图论证系统该被运行。但我觉得被冲击的商品化和物化体系反而使那些具有超越性的事物更显光芒：若干商品世界的所谓规律的荒诞性被更直接地展示出来，展示着那些现有或者被许诺的世俗成功无非也是一起通向“尔曹身与名俱灭”，因而我们更该找到一些可以超越自然与社会给我们的形式的东西，更该勇敢和无畏的走向原来社会无处不在的对异化的默观，更该追求自己在可能超越社会所定义的价值里的实现。这样的具有超越性的东西可能是数学物理、可能是哲学历史或者其他学科和工作。不像其他那些即将作古的规律、事物或者一些等级一样，AI的出现只会让这些超越的研究被扬弃或者以另一种方式发展，但绝不会彻底否定它们。</p>
+<p>这样或许是比较主动的“模型一代”。</p>
 ]]></content>
       <categories>
-        <category>学术</category>
-        <category>量子引力</category>
+        <category>其他</category>
+        <category>社会讨论</category>
       </categories>
   </entry>
   <entry>
@@ -306,27 +327,6 @@
       <categories>
         <category>学术</category>
         <category>拓扑序</category>
-      </categories>
-  </entry>
-  <entry>
-    <title>之前的文章：所谓“模型一代”</title>
-    <url>/2026/12/21/%E4%B9%8B%E5%89%8D%E7%9A%84%E6%96%87%E7%AB%A0%EF%BC%9A%E6%89%80%E8%B0%93%E2%80%9C%E6%A8%A1%E5%9E%8B%E4%B8%80%E4%BB%A3%E2%80%9D/</url>
-    <content><![CDATA[<p>这个是对当时微信群里和朋友圈里流传较广的一篇文章有感：<a href="https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw">https://mp.weixin.qq.com/s/Znh_iOBH8QyllmcELcqRUw</a></p>
-<p>所谓“模型一代”</p>
-<p>2026.11.21</p>
-<p>前几天这篇文章获得了很多转发和关注，我觉得这篇文章所表达的心态是非常典型和代表性的，AI的冲击暴露出了现代社会与高等教育这座冰山隐藏于水面之下的部分，不同的价值观所引发的不同反应在这样的时代背景下被放大到值得我们思考的地步了。</p>
-<p>但在讨论这个之前，我们还是先讨论一下人是如何存在的，因为AI的冲击其实就是在拷问着不同价值观对于人们工作、发展和存在的意义的回答。</p>
-<p>两千年前孔子说“君子不器”，这是相当残酷的一句话，因为他其实直指了一个事实：真正自食其力的人难以避免在社会中被分工，成为“器”（或者好听一点，成为专才）。而那些处在更高地位的人需要成为通才和“不器”，一方面展示他们所拥有的超过普通人的时间和资源，一方面说明着这种“不器”的追求似乎是某种奢侈品，在两千年前那样的社会里，这是与普通人天然隔绝的。</p>
-<p>不过，现代性的发展将这种隔绝在抽象的层面上开放开来，它在形式层面确定了若干以突破枷锁为目的的普遍原则，但是分工与工具化只是以间接却更加普遍的方式出现。它从“器”变成了马克思的alienation和objectification，变成卢卡奇的reification，变成了霍克海默的instrumentalization。这些概念都刻画着绝大多数人已经成为也不得不成为某个领域的“器”的命运。而这种分工与“器”化在近现代最终明确地指向了商品化，人们的学习、发展、劳动成为了商品，人的存在也被压缩为一系列可供定价、比较和交易的属性，成为了若干商品的打包销售。我们能在这个视角下理解很多社会现象，人的使用价值显然不等于人的价值，而人的实用价值也与价格并无必然联系（人们经常把这些当做规律和经验，但这无法摆脱商品交换所根植的荒诞性，因此当这些经验被反例否定都尝试逃避）。无论如何，对于所有社会现象，我们以商品的视角考虑才能获得更全面的理解。</p>
-<p>高等教育也被纳入了这样的社会存在的一部分。高等教育本身是商品，但更重要的，它成为了对人这个现代社会最重要的商品的加工过程。对于一些人来说，高等教育充盈了人的价值与使用价值，但这种价值不一定反映在价格上，这就像若干基础或理论学科的学生所经常抱怨的他们在劳动力市场和工业界的遭遇一样。对于另一些人来说，高等教育只是商品的一次外观调整，它甚至并未触及价值层面，这就像市场上同样产地的货被贴上了不同厂家的牌，而名牌商品就能获得更广的销路和更高的价格。</p>
-<p>同样，另一个伴随着物化与商品化的就是等级制。这种等级制已经随着历史的发展（或黑格尔“自由意识的发展”）逐渐由直接变为间接，但其根本仍然不变地存在着，这种根本的存在来自商品和物品的自然分级。显然，人之间不应建立也难以定义一个能分级的偏序关系，但在商品之间分级是无比自然的，就像勃艮第以风土而分级的葡萄酒一样。商品的分级被投射到人们的分级以及难以剔除的隐性的等级观念。这样的等级观念是广泛的，有一些（如生产资料、财产）容易把握并且比较明显，而很多（如人本身的特质、人的学习和发展）虽然也从社会存在中产生，但把握他们却是很困难的。</p>
-<p>我们可以如此进入AI的问题了。现在出现了一把万能钥匙，一块点金石，一个几乎是我们已知的最全能的商品，这就是AI。但更有趣的是，这个商品并非物质市场层面的，反而它直接作用于以劳动力为商品的市场，文章中所有现象可以从此理解：有人痛恨着这样商品的出现会让自己所身处的等级位置不复存在，有人忧虑着自己作为商品的加工和贴牌过程变得没有意义，有人融入和把握着这样的新的商品过程来获得新的“成功”。事实上，那篇文章的氛围就带着一种被高等教育和高等学府所带来的傲慢和矫情：害怕自己的地位不复存在、泯然众人，因而焦虑甚至反感于AI的改变，却也害怕自己无法把握商品增值与发展的机会，因而积极追求着并嫉妒着那些在AI出现中成功的人。当然，这不是他们的错，甚至不是任何一个人的错，现代社会的商品化是大趋势，而商品化的过程被冲击、质疑甚至瓦解也是这样的大趋势。</p>
-<p>所以路在哪里呢？我们在一个难以不被“器”化和商品化的历史里怎么存在呢？我们当然可以一切照旧，像高等教育体制面对社会的无数改变所做的一样，只是在已经停下的火车里摇晃身体假装它仍在前进，只是运行着系统来试图论证系统该被运行。但我觉得被冲击的商品化和物化体系反而使那些具有超越性的事物更显光芒：若干商品世界的所谓规律的荒诞性被更直接地展示出来，展示着那些现有或者被许诺的世俗成功无非也是一起通向“尔曹身与名俱灭”，因而我们更该找到一些可以超越自然与社会给我们的形式的东西，更该勇敢和无畏的走向原来社会无处不在的对异化的默观，更该追求自己在可能超越社会所定义的价值里的实现。这样的具有超越性的东西可能是数学物理、可能是哲学历史或者其他学科和工作。不像其他那些即将作古的规律、事物或者一些等级一样，AI的出现只会让这些超越的研究被扬弃或者以另一种方式发展，但绝不会彻底否定它们。</p>
-<p>这样或许是比较主动的“模型一代”。</p>
-]]></content>
-      <categories>
-        <category>其他</category>
-        <category>社会讨论</category>
       </categories>
   </entry>
 </search>
